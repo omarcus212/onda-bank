@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #f5f5f5;
+  min-height: 100vh;
+}
+
+/* Container responsivo máximo */
+.container-max {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+/* Card responsivo */
+.card-responsive {
+  @apply bg-white rounded-xl shadow-sm w-full;
+}
+
+/* Esconder BottomNav em desktop */
+@media (min-width: 1024px) {
+  .bottom-nav-mobile {
+    display: none;
+  }
+}
